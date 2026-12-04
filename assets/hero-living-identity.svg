@@ -55,6 +55,20 @@
       .pulse-4 { animation: pulseDot 3.2s ease-in-out 2.4s infinite; }
       .live-dot { animation: pulseSoft 2s ease-in-out infinite; }
       .ring-spin { transform-origin: 685px 182px; animation: orbitSpin 28s linear infinite; }
+      @keyframes revealCycle {
+        0%, 6% { opacity: 0.05; transform: translateY(6px); }
+        24%, 85% { opacity: 1; transform: translateY(0px); }
+        96%, 100% { opacity: 0.05; transform: translateY(6px); }
+      }
+      @keyframes dotsReveal {
+        0%, 4% { opacity: 0.06; }
+        26%, 86% { opacity: 1; }
+        97%, 100% { opacity: 0.06; }
+      }
+      .fade-eyebrow { animation: revealCycle 9.2s ease-in-out 0.15s infinite both; }
+      .fade-name { animation: revealCycle 9.2s ease-in-out 0.4s infinite both; }
+      .fade-meta { animation: revealCycle 9.2s ease-in-out 0.65s infinite both; }
+      .portrait-dots { animation: dotsReveal 9.2s ease-in-out 0.25s infinite both; }
     </style>
   </defs>
 
@@ -69,11 +83,13 @@
   <line x1="36" y1="58" x2="864" y2="58" stroke="#1e293b" stroke-width="1"/>
 
   <!-- Left Identity Column -->
-  <text x="42" y="114" class="mono" font-size="12" letter-spacing="2.5" fill="#fbbf24">HELLO, WORLD. I'M</text>
-  <text x="40" y="176" class="sans" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#f8fafc">Arjun</text>
-  <text x="42" y="214" class="sans" font-size="17" font-weight="500" fill="#cbd5e1">Electronics &amp; Computer Engineering</text>
-  <text x="42" y="246" class="mono" font-size="13" fill="#94a3b8">TypeScript / JavaScript / Python / React / C</text>
-  <text x="42" y="272" class="mono" font-size="11.5" fill="#64748b">building useful software · Kerala, India</text>
+  <text x="42" y="114" class="mono fade-eyebrow" font-size="12" letter-spacing="2.5" fill="#fbbf24">HELLO, WORLD. I'M</text>
+  <text x="40" y="176" class="sans fade-name" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#f8fafc">Arjun</text>
+  <g class="fade-meta">
+    <text x="42" y="214" class="sans" font-size="17" font-weight="500" fill="#cbd5e1">Electronics &amp; Computer Engineering</text>
+    <text x="42" y="246" class="mono" font-size="13" fill="#94a3b8">TypeScript / JavaScript / Python / React / C</text>
+    <text x="42" y="272" class="mono" font-size="11.5" fill="#64748b">building useful software · Kerala, India</text>
+  </g>
 
   <!-- Right Scanner / Dot-Matrix Globe -->
   <circle cx="685" cy="182" r="142" fill="url(#amberGlow)"/>
