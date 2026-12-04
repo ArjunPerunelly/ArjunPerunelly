@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-living-identity.svg?v=3" width="100%" alt="ArjunPerunelly — Living Identity animated hero card" />
+<img src="./assets/hero-living-identity.svg?v=4" width="100%" alt="ArjunPerunelly — Living Identity animated hero card" />
 
 <br/>
 
