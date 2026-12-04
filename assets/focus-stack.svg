@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" role="img" aria-label="Current Focus and Tech Stack">
+  <defs>
+    <linearGradient id="bgFocus" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0d1322"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes shimmerBar {
+        0%, 100% { opacity: 0.35; transform: scaleX(0.6); }
+        50% { opacity: 1; transform: scaleX(1); }
+      }
+      @keyframes numGlow {
+        0%, 100% { fill: #475569; }
+        50% { fill: #fbbf24; }
+      }
+      .bar-1 { transform-origin: 42px 206px; animation: shimmerBar 3.6s ease-in-out infinite; }
+      .bar-2 { transform-origin: 322px 206px; animation: shimmerBar 3.6s ease-in-out 1.2s infinite; }
+      .bar-3 { transform-origin: 602px 206px; animation: shimmerBar 3.6s ease-in-out 2.4s infinite; }
+      .num-1 { animation: numGlow 3.6s ease-in-out infinite; }
+      .num-2 { animation: numGlow 3.6s ease-in-out 1.2s infinite; }
+      .num-3 { animation: numGlow 3.6s ease-in-out 2.4s infinite; }
+    </style>
+  </defs>
+
+  <rect width="900" height="250" rx="16" fill="url(#bgFocus)" stroke="#1e293b" stroke-width="1.2"/>
+
+  <text x="42" y="42" class="mono" font-size="10.5" letter-spacing="2.2" fill="#64748b">CURRENT FOCUS</text>
+  <text x="42" y="74" class="sans" font-size="24" font-weight="600" fill="#f8fafc">Ideas taking shape</text>
+  <line x1="42" y1="94" x2="858" y2="94" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Column 01 -->
+  <g>
+    <text x="42" y="138" class="mono num-1" font-size="22" font-weight="700" fill="#64748b">01</text>
+    <text x="42" y="172" class="sans" font-size="18" font-weight="600" fill="#f8fafc">TypeScript &amp; React</text>
+    <text x="42" y="194" class="mono" font-size="11.5" fill="#94a3b8">Interactive web apps &amp; UI</text>
+    <rect x="42" y="206" width="210" height="2.5" rx="1.25" fill="#1e293b"/>
+    <rect x="42" y="206" width="140" height="2.5" rx="1.25" fill="#fbbf24" class="bar-1"/>
+  </g>
+
+  <!-- Column 02 -->
+  <g>
+    <text x="322" y="138" class="mono num-2" font-size="22" font-weight="700" fill="#64748b">02</text>
+    <text x="322" y="172" class="sans" font-size="18" font-weight="600" fill="#f8fafc">Python &amp; APIs</text>
+    <text x="322" y="194" class="mono" font-size="11.5" fill="#94a3b8">Automation &amp; data integration</text>
+    <rect x="322" y="206" width="210" height="2.5" rx="1.25" fill="#1e293b"/>
+    <rect x="322" y="206" width="140" height="2.5" rx="1.25" fill="#a78bfa" class="bar-2"/>
+  </g>
+
+  <!-- Column 03 -->
+  <g>
+    <text x="602" y="138" class="mono num-3" font-size="22" font-weight="700" fill="#64748b">03</text>
+    <text x="602" y="172" class="sans" font-size="18" font-weight="600" fill="#f8fafc">JavaScript &amp; C</text>
+    <text x="602" y="194" class="mono" font-size="11.5" fill="#94a3b8">Algorithms &amp; ECE foundations</text>
+    <rect x="602" y="206" width="210" height="2.5" rx="1.25" fill="#1e293b"/>
+    <rect x="602" y="206" width="140" height="2.5" rx="1.25" fill="#38bdf8" class="bar-3"/>
+  </g>
+</svg>

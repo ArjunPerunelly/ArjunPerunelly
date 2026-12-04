@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="100%" role="img" aria-label="Open Channel">
+  <defs>
+    <linearGradient id="bgOpen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0d1424"/>
+    </linearGradient>
+    <radialGradient id="beaconGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes beacon {
+        0%, 100% { transform: scale(0.92); opacity: 0.5; }
+        50% { transform: scale(1.06); opacity: 1; }
+      }
+      .beacon-ring { transform-origin: 760px 95px; animation: beacon 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="900" height="190" rx="16" fill="url(#bgOpen)" stroke="#1e293b" stroke-width="1.2"/>
+
+  <text x="42" y="42" class="mono" font-size="10.5" letter-spacing="2.2" fill="#64748b">OPEN CHANNEL</text>
+  <text x="42" y="76" class="sans" font-size="24" font-weight="600" fill="#f8fafc">Build the next chapter</text>
+
+  <text x="42" y="138" class="mono" font-size="11.5" fill="#64748b">GITHUB</text>
+  <text x="200" y="138" class="mono" font-size="12" fill="#e2e8f0">@ArjunPerunelly</text>
+
+  <text x="42" y="160" class="mono" font-size="11.5" fill="#64748b">PORTFOLIO</text>
+  <text x="200" y="160" class="mono" font-size="12" fill="#a78bfa">arjun-perunelly-portfolio.netlify.app</text>
+
+  <!-- Right Beacon -->
+  <circle cx="760" cy="95" r="76" fill="url(#beaconGlow)"/>
+  <circle cx="760" cy="95" r="56" fill="none" stroke="#6366f1" stroke-width="1.2" stroke-opacity="0.55" class="beacon-ring"/>
+  <circle cx="760" cy="95" r="36" fill="none" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.35"/>
+  <circle cx="760" cy="95" r="4" fill="#fbbf24"/>
+</svg>
